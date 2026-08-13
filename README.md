@@ -161,6 +161,29 @@ NovaGen_Research_Labs/
     ├── __init__.py
     └── predictor.py
 
+## 📸 Application Screenshots
+
+### 🏠 Home Page
+
+![Home Page](screenshots/home.png)
+
+### 📊 Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### 📈 Data Analysis
+
+![Data Analysis](screenshots/data_analysis.png)
+
+### 🩺 Health Prediction
+
+![Health Prediction](screenshots/health_prediction.png)
+
+### ℹ️ About Project
+
+![About Project](screenshots/about.png)
+
+---
 
 ## ⚙️ Installation
 
