@@ -5,6 +5,7 @@ NovaGen is an AI-powered healthcare application that predicts whether an individ
 The application uses an **XGBoost Classification Model** and provides an interactive web interface built with **Streamlit**.
 
 ---
+
 ## 📌 Overview
 
 NovaGen Health Risk Prediction System is designed to analyze health-related information and provide a predicted health status along with a confidence score.
@@ -13,11 +14,12 @@ The system includes an interactive dashboard, data analysis visualizations, heal
 
 ### 🎯 Objective
 
-The objective of NovaGen is to develop a machine learning system that can predict an individual's health status using medical history, lifestyle habits, and physiological measurements.
+The objective of this project is to develop a machine learning system that can predict an individual's health status using medical history, lifestyle habits, and physiological measurements.
 
 The system can assist in health risk analysis and support research-oriented healthcare applications.
 
 ---
+
 ## 🚀 Features
 
 - 🏠 Interactive Home Dashboard
@@ -33,6 +35,7 @@ The system can assist in health risk analysis and support research-oriented heal
 - 📱 Responsive Streamlit Layout
 
 ---
+
 ## 🧠 Machine Learning
 
 ### Model Used
@@ -65,6 +68,9 @@ The trained model is saved as:
 
 ```text
 health_prediction_model.pkl
+```
+
+---
 
 ## 📊 Model Performance
 
@@ -82,6 +88,9 @@ The XGBoost model achieved the following results on the test dataset:
 ```text
 [[849  51]
  [ 56 954]]
+```
+
+---
 
 ## 📂 Dataset
 
@@ -96,6 +105,9 @@ The project uses a healthcare dataset containing:
 ```text
 0 → Healthy
 1 → Unhealthy
+```
+
+---
 
 ## 🛠️ Technologies Used
 
@@ -160,6 +172,9 @@ NovaGen_Research_Labs/
 └── utils/
     ├── __init__.py
     └── predictor.py
+```
+
+---
 
 ## 📸 Application Screenshots
 
@@ -190,7 +205,22 @@ NovaGen_Research_Labs/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/NovaGen_Research_Labs.git
+git clone https://github.com/umarhanzala786/NovaGen_Research_Labs.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd NovaGen_Research_Labs
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
 
 ## ▶️ Run the Application
 
@@ -198,6 +228,9 @@ Start the Streamlit application using:
 
 ```bash
 streamlit run app.py
+```
+
+---
 
 ## 🔮 Future Enhancements
 
